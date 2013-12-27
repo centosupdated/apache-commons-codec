@@ -3,7 +3,7 @@
 
 Name:          apache-%{short_name}
 Version:       1.8
-Release:       6%{?dist}
+Release:       7%{?dist}
 Summary:       Implementations of common encoders and decoders
 License:       ASL 2.0
 URL:           http://commons.apache.org/%{base_name}/
@@ -60,6 +60,9 @@ sed -i 's/\r//' RELEASE-NOTES*.txt LICENSE.txt NOTICE.txt
 %doc LICENSE.txt NOTICE.txt aspell-mail.txt
 
 %changelog
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 1.8-7
+- Mass rebuild 2013-12-27
+
 * Fri Sep 20 2013 Mikolaj Izdebski <mizdebsk@redhat.com> - 1.8-6
 - Add BuildRequires on apache-commons-parent >= 26-7
 
